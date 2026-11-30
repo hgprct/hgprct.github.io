@@ -1,0 +1,17 @@
+---
+version: 1
+overrides:
+  _includes/cv/render.liquid:
+    owner: al_folio_cv
+    gem_version: 1.0.2
+    upstream_path: templates/cv/render.liquid
+    upstream_sha256: eaff444ab8d7407008e422ecc4be3c56c586fe2397951d54dbfb6aef7fc2eac0
+    local_sha256: a7dff25520d3f41e0b6dcd6d6ff7d5ee365efc53cb496c673a9c59e604668049
+    acknowledged_at: '2026-11-30'
+  _sass/_themes.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _sass/_themes.scss
+    upstream_sha256: b581e43dcfbf21c14f388e2b585474c886fad62f6b5a0444f7832e7f69745f1f
+    local_sha256: 201f3f043fbe30b39f4ad3012056f6075985d7b6ef25331ff64f009d3c8823f2
+    acknowledged_at: '2026-11-30'

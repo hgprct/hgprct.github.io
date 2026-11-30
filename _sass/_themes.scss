@@ -1,0 +1,147 @@
+/*******************************************************************************
+ * Themes — Surcharge locale pour hgprct.github.io
+ ******************************************************************************/
+
+:root {
+  color-scheme: light;
+  --global-bg-color: #faf8f5; // Fond papier blanc cassé chaleureux
+  --global-code-bg-color: rgba(43, 91, 132, 0.06);
+  --global-text-color: #1c1c1e; // Texte anthracite doux
+  --global-text-color-light: #6e6e73;
+  --global-theme-color: #2b5b84; // Bleu ardoise académique (remplace le violet)
+  --global-hover-color: #1d3f5e; // Bleu plus foncé au survol
+  --global-hover-text-color: #ffffff;
+  --global-footer-bg-color: #1c1c1e;
+  --global-footer-text-color: #e5e5ea;
+  --global-footer-link-color: #faf8f5;
+  --global-distill-app-color: #6e6e73;
+  --global-divider-color: rgba(0, 0, 0, 0.08);
+  --global-card-bg-color: #f3efea; // Fond des cartes légèrement contrasté
+  --global-highlight-color: #b85233;
+  --global-back-to-top-bg-color: rgba(0, 0, 0, 0.4);
+  --global-back-to-top-text-color: #ffffff;
+  --global-newsletter-bg-color: #f3efea;
+  --global-newsletter-text-color: #1c1c1e;
+
+  --global-tip-block: #42b983;
+  --global-tip-block-bg: #e2f5ec;
+  --global-tip-block-text: #215d42;
+  --global-tip-block-title: #359469;
+  --global-warning-block: #e7c000;
+  --global-warning-block-bg: #fff8d8;
+  --global-warning-block-text: #6b5900;
+  --global-warning-block-title: #b29400;
+  --global-danger-block: #c00;
+  --global-danger-block-bg: #ffe0e0;
+  --global-danger-block-text: #600;
+  --global-danger-block-title: #c00;
+
+  #light-toggle-system {
+    padding-left: 10px;
+    padding-top: 12px;
+    display: block;
+  }
+  #light-toggle-dark {
+    display: none;
+  }
+  #light-toggle-light {
+    display: none;
+  }
+  .only-light {
+    display: block;
+  }
+  .only-dark {
+    display: none;
+  }
+  #back-to-top {
+    color: var(--global-back-to-top-text-color);
+    background: var(--global-back-to-top-bg-color);
+  }
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --global-bg-color: #16181d;
+  --global-code-bg-color: #21252b;
+  --global-text-color: #e6edf3;
+  --global-text-color-light: #8b949e;
+  --global-theme-color: #64a0d6; // Bleu ciel doux pour le mode sombre
+  --global-hover-color: #8ab8e6;
+  --global-hover-text-color: #ffffff;
+  --global-footer-bg-color: #21252b;
+  --global-footer-text-color: #c9d1d9;
+  --global-footer-link-color: #e6edf3;
+  --global-distill-app-color: #e6edf3;
+  --global-divider-color: #30363d;
+  --global-card-bg-color: #1f232a;
+  --global-back-to-top-bg-color: rgba(255, 255, 255, 0.5);
+  --global-back-to-top-text-color: #16181d;
+  --global-newsletter-bg-color: #1f232a;
+  --global-newsletter-text-color: #e6edf3;
+
+  --global-tip-block: #42b983;
+  --global-tip-block-bg: #e2f5ec;
+  --global-tip-block-text: #215d42;
+  --global-tip-block-title: #359469;
+  --global-warning-block: #e7c000;
+  --global-warning-block-bg: #fff8d8;
+  --global-warning-block-text: #6b5900;
+  --global-warning-block-title: #b29400;
+  --global-danger-block: #c00;
+  --global-danger-block-bg: #ffe0e0;
+  --global-danger-block-text: #600;
+  --global-danger-block-title: #c00;
+
+  .only-light {
+    display: none;
+  }
+  .only-dark {
+    display: block;
+  }
+}
+
+html[data-theme-setting="dark"] {
+  #light-toggle-system {
+    display: none;
+  }
+  #light-toggle-dark {
+    padding-left: 10px;
+    padding-top: 12px;
+    display: block;
+  }
+  #light-toggle-light {
+    display: none;
+  }
+  #back-to-top {
+    color: var(--global-back-to-top-text-color);
+    background: var(--global-back-to-top-bg-color);
+  }
+}
+
+html[data-theme-setting="light"] {
+  #light-toggle-system {
+    display: none;
+  }
+  #light-toggle-dark {
+    display: none;
+  }
+  #light-toggle-light {
+    padding-left: 10px;
+    padding-top: 12px;
+    display: block;
+  }
+}
+// Photo de profil légèrement réduite sur la page about (le gem impose 30 %).
+// Sélecteur plus spécifique car ce fichier est chargé avant _components.scss.
+@media (min-width: 576px) {
+  .profile.float-right,
+  .profile.float-left {
+    width: 28%;
+  }
+}
+
+// Bio de la page about justifiée ; la césure évite les grands espaces entre les mots.
+.bio p {
+  text-align: justify;
+  hyphens: auto;
+}
